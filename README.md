@@ -1,24 +1,29 @@
-# caledar-main
+# Calendar Demo
 
-## Project setup
-```
+Демонстрационное приложение с переиспользуемым компонентом календаря на Vue 3.
+
+## Установка
+
+```bash
 npm install
 ```
 
-### Compiles and hot-reloads for development
-```
-npm run serve
+## Запуск для разработки
+
+```bash
+npm run dev
 ```
 
-### Compiles and minifies for production
-```
+Приложение будет доступно на http://localhost:3000
+
+## Сборка для продакшена
+
+```bash
 npm run build
 ```
 
-### Lints and fixes files
-```
+## Линтинг
+
+```bash
 npm run lint
 ```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
